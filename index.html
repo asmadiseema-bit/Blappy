@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I love you zaki 💗</title>
+
+<style>
+body{
+margin:0;
+overflow:hidden;
+background:linear-gradient(180deg,#ffd6ec,#e0f7ff,#fff0d6);
+font-family:"Comic Sans MS",cursive;
+}
+
+/* 🌸 HEART RAIN */
+.heart{
+position:absolute;
+color:#ff8fab;
+font-size:20px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);opacity:1;}
+100%{transform:translateY(110vh);opacity:0;}
+}
+
+/* 💻 LAPTOP */
+.laptop{
+position:absolute;
+width:500px;
+height:300px;
+background:#fdfdfd;
+border-radius:20px;
+border:8px solid #d8c3ff;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) rotateX(90deg);
+animation:openLaptop 3s forwards;
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+overflow:hidden;
+}
+
+@keyframes openLaptop{
+to{transform:translate(-50%,-50%) rotateX(0deg);}
+}
+
+/* 🖤 COLLAGE */
+.collage{
+display:grid;
+grid-template-columns:1fr 1fr 1fr;
+gap:5px;
+padding:10px;
+filter:grayscale(100%);
+}
+
+.collage img{
+width:100%;
+height:80px;
+object-fit:cover;
+border-radius:10px;
+border:3px dashed #bbb;
+}
+
+/* ✋ HAND */
+.hand{
+position:absolute;
+bottom:-100px;
+left:50%;
+transform:translateX(-50%);
+font-size:80px;
+animation:handClose 4s 4s forwards;
+}
+
+@keyframes handClose{
+0%{bottom:-100px;}
+50%{bottom:150px;}
+100%{bottom:150px;}
+}
+
+/* 🌈 SLIDESHOW */
+.slideshow{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+display:flex;
+opacity:0;
+animation:showSlides 2s 7s forwards;
+}
+
+@keyframes showSlides{
+to{opacity:1;}
+}
+
+.slide{
+min-width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+animation:slideMove 20s infinite;
+}
+
+@keyframes slideMove{
+0%{transform:translateX(0);}
+100%{transform:translateX(-400%);}
+}
+
+/* 💌 TEXT POPUP */
+.love-text{
+position:absolute;
+top:40%;
+width:100%;
+text-align:center;
+font-size:50px;
+color:white;
+text-shadow:3px 3px 0px #ff8fab;
+opacity:0;
+animation:showText 1s 9s forwards;
+}
+
+@keyframes showText{
+to{opacity:1;}
+}
+
+.word{
+opacity:0;
+display:inline-block;
+animation:popWord 0.5s forwards;
+}
+
+.word:nth-child(1){animation-delay:9s;}
+.word:nth-child(2){animation-delay:9.5s;}
+.word:nth-child(3){animation-delay:10s;}
+.word:nth-child(4){animation-delay:10.5s;}
+
+@keyframes popWord{
+0%{transform:scale(0);opacity:0;}
+100%{transform:scale(1);opacity:1;}
+}
+</style>
+</head>
+<body>
+
+<!-- 💻 Laptop -->
+<div class="laptop">
+<div class="collage">
+<img src="https://i.ibb.co/HpC09BRR/IMG-20260305-050228.jpg">
+<img src="https://i.ibb.co/whzZDTf6/IMG-20260305-050525.jpg">
+<img src="https://i.ibb.co/F4FwKRTT/IMG-20260305-050450.png">
+<img src="https://i.ibb.co/xpWNNdy/IMG-20260305-050145.jpg">
+<img src="https://i.ibb.co/7JLJZZPZ/IMG-20260305-050206.jpg">
+</div>
+</div>
+
+<!-- ✋ Hand -->
+<div class="hand">🤚</div>
+
+<!-- 🌈 Slideshow -->
+<div class="slideshow">
+<div class="slide" style="background-image:url('https://i.ibb.co/LXKr83XV/IMG-20260305-053039-979.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.ibb.co/Y4V5vwbD/IMG-20260305-053054-448.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.ibb.co/SX0HZKK0/IMG-20260305-053051-736.jpg')"></div>
+<div class="slide" style="background-image:url('https://i.ibb.co/Q74Q44yq/Screenshot-20260123-184542.png')"></div>
+<div class="slide" style="background-image:url('https://i.ibb.co/dsJkFc34/1768413296832.png')"></div>
+</div>
+
+<!-- 💌 Love Text -->
+<div class="love-text">
+<span class="word">I</span>
+<span class="word">love</span>
+<span class="word">you</span>
+<span class="word">zaki 💗</span>
+</div>
+
+<script>
+/* 💗 Generate Falling Hearts */
+for(let i=0;i<40;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="♥";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+heart.style.fontSize=(15+Math.random()*20)+"px";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+  </html>
